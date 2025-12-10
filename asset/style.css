@@ -1,0 +1,18 @@
+h1 {
+    font-size: 32px;
+    color: #2a6bff;
+    text-align: center;
+}
+
+p {
+    font-style: italic;
+    color: #555;
+}
+
+#historial {
+    margin-top: 20px;
+    font-weight: bold;
+    background: #f3f3f3;
+    padding: 10px;
+    border-radius: 6px;
+}
